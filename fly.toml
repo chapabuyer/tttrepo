@@ -1,0 +1,10 @@
+app = "username-monitor"
+
+[env]
+BOT_TOKEN = ""
+USER_ID = ""
+USERNAME = ""
+CHECK_INTERVAL = "20"
+
+[build]
+  image = "Dockerfile"
